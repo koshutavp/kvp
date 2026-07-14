@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - True or Fake</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        ul {
+            margin-bottom: 15px;
+        }
+        .effective-date {
+            font-weight: bold;
+            color: #7f8c8d;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="effective-date">Effective Date: July 14, 2026</p>
+
+    <p>Vadym Koshuta ("Developer", "we", "us", or "our") built the <strong>True or Fake</strong> app as a Free app. This SERVICE is provided by Vadym Koshuta at no cost and is intended for use as is.</p>
+
+    <p>This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.</p>
+
+    <p>If you choose to use our Service, then you agree to the collection and use of information in relation to this policy.</p>
+
+    <h2>Information Collection and Use</h2>
+    <p>For a better experience, while using our Service, we may require you to provide us with certain personally identifiable information (such as a player name). The information that we request will be retained on your device and is not collected by us in any way.</p>
+    <p>The app does use third-party services that may collect information used to identify you, primarily for the purpose of serving advertisements and analyzing app performance.</p>
+    <p>Link to the privacy policy of third-party service providers used by the app:</p>
+    <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543?hl=uk" target="_blank" rel="noopener noreferrer">AdMob</a></li>
+    </ul>
+
+    <h2>Advertising</h2>
+    <p>We use Google AdMob to display ads in our application. AdMob may collect and use data (such as your device's Advertising ID, IP address, and device information) to provide targeted advertising and evaluate the performance of ad campaigns. You can opt-out of personalized advertising by visiting your device's Google Settings.</p>
+
+    <h2>Log Data</h2>
+    <p>We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol ("IP") address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.</p>
+
+    <h2>Security</h2>
+    <p>We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.</p>
+
+    <h2>Changes to This Privacy Policy</h2>
+    <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+
+    <h2>Contact Us</h2>
+    <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: <a href="mailto:koshutavp@gmail.com"><strong>koshutavp@gmail.com</strong></a>.</p>
+</div>
+
+</body>
+</html>
